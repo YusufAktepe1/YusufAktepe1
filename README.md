@@ -7,6 +7,9 @@ Bilgisayar Programcılığı ön lisans öğrencisiyim (mezuniyet: Mart 2027). *
 - 🔍 Kendi görüntü tabanlı kalite kontrol sistemimi geliştirdim: sağlam ürün fotoğraflarından öğrenip hatalı ürünü
   buluyor, hatanın yerini gösteriyor ve kararı PLC'ye iletiyor. Ayrıntılar:
   [goruntu-kalite-kontrol](https://github.com/YusufAktepe1/goruntu-kalite-kontrol)
+- 🛠️ Makinelerin sensör verisinden arızayı oluşmadan önce fark eden, nedenini ve alarm limitine kalan süreyi
+  tahmin eden bir kestirimci bakım sistemi geliştirdim. Ayrıntılar:
+  [kestirimci-bakim-sistemi](https://github.com/YusufAktepe1/kestirimci-bakim-sistemi)
 - 📏 Bir sistemin iyi olduğuna inanmak yerine ölçmeyi önemsiyorum: neyin işe yarayıp neyin yaramadığını sayılarla
   görmek.
 - 🌱 Şu an öğrendiklerim: Python, OpenCV, derin öğrenme temelleri, nesne tespit modelleri.
