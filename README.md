@@ -4,14 +4,14 @@
 Claude Code ile birlikte yazıyorum, sonucu testle ve ölçümle doğruluyorum.
 
 Bilgisayar Programcılığı ön lisans öğrencisiyim (mezuniyet: Mart 2027). Flexrob Makine & Otomasyon'da staj yaptım.
-İlgi alanım fabrikanın içi: **görsel kalite kontrol**, **kestirimci bakım** ve **üretim yazılımları**.
+Gerçek bir iş problemini çözen yazılımlar geliştirmeyi seviyorum: **web ve masaüstü uygulamaları**, **backend
+servisleri**, **veri ve görüntü işleme**. Projelerimin bir kısmı üretim ve endüstriyel otomasyon alanında.
 
 ---
 
 ### 🏭 Ürün olarak geliştirdiklerim
 
 Bu projelerin kaynak kodu özel repolarda geliştiriliyor; tanıtım sayfalarında ekranlar ve çalışma mantığı var.
-İşe alım süreçlerinde kodu canlı olarak gösterebilirim.
 
 | Proje | Ne yapıyor? |
 |---|---|
