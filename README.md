@@ -17,6 +17,7 @@ Bu projelerin kaynak kodu özel repolarda geliştiriliyor; tanıtım sayfaların
 |---|---|
 | [**Görüntü Tabanlı Kalite Kontrol**](https://github.com/YusufAktepe1/goruntu-kalite-kontrol) | Yalnız sağlam ürün fotoğraflarından öğrenir, hatanın yerini ısı haritasıyla gösterir, OK / NOK / "emin değilim" kararını Modbus TCP ile PLC'ye iletir. |
 | [**Kestirimci Bakım Sistemi**](https://github.com/YusufAktepe1/kestirimci-bakim-sistemi) | Sensör verisinden arızayı oluşmadan fark eder, olası nedenini ve alarm limitine kalan süreyi tahmin eder. |
+| [**Dijital İkiz – Sanal Pompa Fabrikası**](https://github.com/YusufAktepe1/Dijital--kizz) | Tarayıcıda çalışan, tamamen sentetik veriyle beslenen canlı 3D fabrika ikizi: 5 alan, 15 hat, MQTT, sanal PLC ve 32 sanal kamera. Üretim, kalite, İSG, bakım, enerji, depo, sevkiyat, tedarik ve sipariş ayrı ekranlarda; geleceği ileri sarma ve kestirimci bakım dahil. |
 | [**Sentetik Görüntü Üretici**](https://github.com/YusufAktepe1/sentetik-goruntu-uretici) | Kalite kontrol modelleri için hata maskeli sentetik ürün görüntüsü üretir. |
 
 ### 🧩 Açık kaynak projeler (.NET)
@@ -50,6 +51,6 @@ anlattım.
 **Kullandığım araçlar**
 
 `C#` `.NET` `ASP.NET Core` `Blazor` `WPF` `EF Core` `SQL Server` `Python` `OpenCV` `PyTorch` `ONNX Runtime`
-`SQLite` `Modbus TCP` `Git` `GitHub Actions` `Claude Code`
+`SQLite` `Modbus TCP` `MQTT` `SimPy` `Three.js` `Git` `GitHub Actions` `Claude Code`
 
 **İletişim:** [yusufaktepe322@gmail.com](mailto:yusufaktepe322@gmail.com)
